@@ -1,0 +1,32 @@
+[
+  {
+    "id": "scout",
+    "name": "Scout",
+    "max_hp": 45,
+    "speed_tiles_per_sec": 1.5,
+    "reward": 12,
+    "life_cost": 1,
+    "radius": 12,
+    "color": "#e65100"
+  },
+  {
+    "id": "runner",
+    "name": "Runner",
+    "max_hp": 32,
+    "speed_tiles_per_sec": 2.4,
+    "reward": 14,
+    "life_cost": 1,
+    "radius": 10,
+    "color": "#f9a825"
+  },
+  {
+    "id": "tank",
+    "name": "Armored Tank",
+    "max_hp": 160,
+    "speed_tiles_per_sec": 0.85,
+    "reward": 30,
+    "life_cost": 3,
+    "radius": 16,
+    "color": "#6a1b9a"
+  }
+]

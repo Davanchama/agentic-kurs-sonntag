@@ -1,0 +1,6 @@
+[project]
+name = "tower-defense"
+version = "0.1.0"
+description = "Graphical 2D tower defense game"
+requires-python = ">=3.12"
+dependencies = []

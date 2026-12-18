@@ -1,0 +1,44 @@
+[
+  {
+    "id": "arrow",
+    "name": "Arrow Tower",
+    "cost": 50,
+    "range_tiles": 2.8,
+    "damage": 18,
+    "fire_rate": 1.6,
+    "projectile_speed": 420.0,
+    "splash_radius": 0.0,
+    "slow_factor": 1.0,
+    "slow_duration": 0.0,
+    "targeting": "first",
+    "color": "#2e7d32"
+  },
+  {
+    "id": "cannon",
+    "name": "Cannon Tower",
+    "cost": 85,
+    "range_tiles": 2.4,
+    "damage": 42,
+    "fire_rate": 0.7,
+    "projectile_speed": 310.0,
+    "splash_radius": 70.0,
+    "slow_factor": 1.0,
+    "slow_duration": 0.0,
+    "targeting": "strongest",
+    "color": "#c62828"
+  },
+  {
+    "id": "frost",
+    "name": "Frost Tower",
+    "cost": 70,
+    "range_tiles": 2.6,
+    "damage": 10,
+    "fire_rate": 1.1,
+    "projectile_speed": 360.0,
+    "splash_radius": 0.0,
+    "slow_factor": 0.5,
+    "slow_duration": 2.2,
+    "targeting": "closest",
+    "color": "#1565c0"
+  }
+]
